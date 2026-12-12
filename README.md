@@ -32,13 +32,6 @@
 - 📱 **Edge-to-edge** layout that respects system bars
 - 🌗 **Material 3 DayNight** theme with a dedicated night resource set
 
-## 📱 Screenshots
-
-> Add your screenshots to a `screenshots/` folder and update the paths below.
-
-| Home | Next 7 Days |
-|:----:|:-----------:|
-| ![Home](screenshots/home.png) | ![Forecast](screenshots/forecast.png) |
 
 ## 🛠️ Tech Stack
 
