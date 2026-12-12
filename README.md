@@ -56,11 +56,11 @@
 
 The project uses a simple, layered package structure. The diagram below shows how the screens, adapters, models, and resources relate to each other:
 
-![Architecture Diagram](docs/architecture.png)
+![Architecture Diagram](architecture.png)
 
 ### Navigation Flow
 
-![Navigation Flow](docs/navigation.png)
+![Navigation Flow](navigation.png)
 
 ### How it works
 
